@@ -1,0 +1,8 @@
+
+{
+  "name": "Zenith Learning System",
+  "description": "A premium, student-focused note-taking ecosystem featuring rich text editing, intelligent categorization, productivity tools, and AI-powered study aids using Gemini.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
